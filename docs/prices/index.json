@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:41:16+0100",
+ "updated": "2026-12-02T02:40:58+0100",
  "expansions": {
   "expansion-1585": {
    "name": "expansion-1585",
@@ -507,7 +507,7 @@
   },
   "lost-thunder": {
    "name": "Lost Thunder",
-   "count": 275
+   "count": 276
   },
   "wcd-2018": {
    "name": "WCD 2018",
@@ -2387,7 +2387,7 @@
   },
   "expansion-6328": {
    "name": "expansion-6328",
-   "count": 483
+   "count": 484
   },
   "the-glory-of-team-rocket": {
    "name": "The Glory of Team Rocket",
@@ -2603,7 +2603,7 @@
   },
   "expansion-6232": {
    "name": "expansion-6232",
-   "count": 172
+   "count": 174
   },
   "expansion-6324": {
    "name": "expansion-6324",
@@ -2703,11 +2703,11 @@
   },
   "expansion-6392": {
    "name": "expansion-6392",
-   "count": 136
+   "count": 144
   },
   "expansion-6393": {
    "name": "expansion-6393",
-   "count": 170
+   "count": 185
   },
   "mega-evolution": {
    "name": "Mega Evolution",
