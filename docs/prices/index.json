@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:40:58+0100",
+ "updated": "2026-12-05T00:53:12+0100",
  "expansions": {
   "expansion-1585": {
    "name": "expansion-1585",
@@ -67,7 +67,7 @@
   },
   "expansion-2107": {
    "name": "expansion-2107",
-   "count": 105
+   "count": 107
   },
   "expansion-1605": {
    "name": "expansion-1605",
@@ -467,7 +467,7 @@
   },
   "shining-legends": {
    "name": "Shining Legends",
-   "count": 92
+   "count": 93
   },
   "crimson-invasion": {
    "name": "Crimson Invasion",
@@ -531,7 +531,7 @@
   },
   "unified-minds": {
    "name": "Unified Minds",
-   "count": 293
+   "count": 294
   },
   "expansion-2514": {
    "name": "expansion-2514",
@@ -2603,7 +2603,7 @@
   },
   "expansion-6232": {
    "name": "expansion-6232",
-   "count": 174
+   "count": 175
   },
   "expansion-6324": {
    "name": "expansion-6324",
@@ -2675,7 +2675,7 @@
   },
   "expansion-6231": {
    "name": "expansion-6231",
-   "count": 24
+   "count": 27
   },
   "phantasmal-flames": {
    "name": "Phantasmal Flames",
@@ -3053,8 +3053,8 @@
    "name": "expansion-6694",
    "count": 187
   },
-  "expansion-6699": {
-   "name": "expansion-6699",
+  "tag-team-collection-booster": {
+   "name": "Tag Team Collection Booster",
    "count": 266
   },
   "30th-celebration": {
@@ -3081,24 +3081,24 @@
    "name": "expansion-6767",
    "count": 20
   },
-  "expansion-6700": {
-   "name": "expansion-6700",
+  "sky-ruler-booster": {
+   "name": "Sky Ruler Booster",
    "count": 122
   },
   "30th-celebration-simplified-chinese": {
    "name": "30th Celebration Simplified Chinese",
    "count": 45
   },
-  "expansion-6701": {
-   "name": "expansion-6701",
+  "hidden-shadow-booster": {
+   "name": "Hidden Shadow Booster",
    "count": 125
   },
-  "expansion-6703": {
-   "name": "expansion-6703",
+  "legends-awakened-id-th-booster": {
+   "name": "Legends Awakened ID/TH Booster",
    "count": 136
   },
-  "expansion-6702": {
-   "name": "expansion-6702",
+  "first-impact-booster": {
+   "name": "First Impact Booster",
    "count": 84
   },
   "expansion-6922": {
@@ -3136,6 +3136,10 @@
   "aura-seeker-booster": {
    "name": "Aura Seeker Booster",
    "count": 114
+  },
+  "sword-shield-id-th-booster": {
+   "name": "Sword & Shield ID/TH Booster",
+   "count": 67
   }
  }
 }
