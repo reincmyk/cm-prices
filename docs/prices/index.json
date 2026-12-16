@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:44:37+0100",
+ "updated": "2026-12-15T02:42:20+0100",
  "expansions": {
   "expansion-1585": {
    "name": "expansion-1585",
@@ -3144,6 +3144,10 @@
   "shiny-vmax-collection-booster": {
    "name": "Shiny VMAX Collection Booster",
    "count": 223
+  },
+  "expansion-7009": {
+   "name": "expansion-7009",
+   "count": 151
   }
  }
 }
