@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:44:50+0100",
+ "updated": "2026-12-18T02:42:29+0100",
  "expansions": {
   "expansion-1585": {
    "name": "expansion-1585",
@@ -419,7 +419,7 @@
   },
   "fates-collide": {
    "name": "Fates Collide",
-   "count": 162
+   "count": 163
   },
   "xy-trainer-kit-pikachu-libre-suicune": {
    "name": "XY Trainer Kit Pikachu Libre & Suicune",
@@ -627,7 +627,7 @@
   },
   "vivid-voltage": {
    "name": "Vivid Voltage",
-   "count": 225
+   "count": 226
   },
   "shiny-star-v": {
    "name": "Shiny Star V",
@@ -2699,7 +2699,7 @@
   },
   "expansion-6391": {
    "name": "expansion-6391",
-   "count": 200
+   "count": 204
   },
   "expansion-6392": {
    "name": "expansion-6392",
@@ -2839,7 +2839,7 @@
   },
   "expansion-6455": {
    "name": "expansion-6455",
-   "count": 302
+   "count": 303
   },
   "ascended-heroes": {
    "name": "Ascended Heroes",
