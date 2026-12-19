@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:42:29+0100",
+ "updated": "2026-12-19T02:44:36+0100",
  "expansions": {
   "expansion-1585": {
    "name": "expansion-1585",
@@ -131,7 +131,7 @@
   },
   "ex-team-rocket-returns": {
    "name": "EX Team Rocket Returns",
-   "count": 112
+   "count": 113
   },
   "ex-deoxys": {
    "name": "EX Deoxys",
@@ -1017,8 +1017,8 @@
    "name": "MCharizard EX Mega Battle Deck",
    "count": 23
   },
-  "wild-blaze-booster": {
-   "name": "Wild Blaze Booster",
+  "wild-blaze": {
+   "name": "Wild Blaze",
    "count": 90
   },
   "yveltal-half-deck": {
@@ -3109,8 +3109,8 @@
    "name": "expansion-6704",
    "count": 141
   },
-  "expansion-6940": {
-   "name": "expansion-6940",
+  "mcdonald-s-collection-2026": {
+   "name": "McDonald's Collection 2026",
    "count": 15
   },
   "expansion-6933": {
