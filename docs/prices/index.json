@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:48:02+0100",
+ "updated": "2026-12-31T02:45:54+0100",
  "expansions": {
   "expansion-1585": {
    "name": "expansion-1585",
@@ -3152,6 +3152,10 @@
   "play-pok-mon-prize-pack-series-ten": {
    "name": "Play! Pok\u00e9mon Prize Pack Series Ten",
    "count": 109
+  },
+  "expansion-7010": {
+   "name": "expansion-7010",
+   "count": 123
   }
  }
 }
